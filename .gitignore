@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+env/
+backend/venv/
+frontend/node_modules/
+
+# Environment files
+.env
+.env.local
+*.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+backend/__pycache__/
+backend/*.pyc
+frontend/.next/
+frontend/out/
+
+# Logs
+*.log
